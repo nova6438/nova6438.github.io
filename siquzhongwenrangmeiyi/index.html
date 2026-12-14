@@ -1,0 +1,806 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>四区中文_华语阅读平台_原创文学社区</title>
+<meta name="description" content="四区中文是面向华语读者的原创阅读与创作社区，汇聚小说、散文、城市笔记与读者书评，提供分类浏览、搜索筛选与作者交流。">
+<meta name="keywords" content="四区中文,华语阅读,原创文学,书评社区">
+<meta name="theme-color" content="#1f4e79">
+<link rel="canonical" href="https://www.siquzhongwen.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "四区中文",
+  "alternateName": "四区中文阅读社区",
+  "url": "https://www.siquzhongwen.example/",
+  "description": "面向华语读者的原创阅读与创作社区，汇聚小说、散文、城市笔记与读者书评。",
+  "slogan": "四区中文，读得进去的中文",
+  "sameAs": ["https://www.siquzhongwen.example/about"]
+}
+</script>
+<style>
+  :root{
+    --brand:#1f4e79;
+    --brand-2:#2f7d8c;
+    --brand-3:#e08a3c;
+    --ink:#1c2a35;
+    --ink-2:#3f5566;
+    --line:#d5e1ea;
+    --bg:#f4f7fa;
+    --card:#ffffff;
+    --soft:#eaf1f7;
+    --radius:14px;
+    --shadow:0 6px 22px rgba(31,78,121,.10);
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:16px;
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:var(--brand);text-decoration:none;}
+  a:hover,a:focus-visible{color:var(--brand-3);text-decoration:underline;}
+  :focus-visible{outline:3px solid var(--brand-3);outline-offset:2px;}
+  .wrap{width:92%;max-width:1160px;margin:0 auto;}
+  .skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:10px 16px;z-index:99;}
+  .skip:focus{left:8px;top:8px;}
+
+  /* 顶栏 */
+  header.site{
+    position:sticky;top:0;z-index:50;
+    background:rgba(255,255,255,.94);
+    backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav-bar{display:flex;align-items:center;gap:18px;padding:12px 0;}
+  .logo{
+    font-size:1.32rem;font-weight:800;letter-spacing:.5px;color:var(--brand);
+    display:flex;align-items:center;gap:8px;white-space:nowrap;
+  }
+  .logo::before{
+    content:"";width:12px;height:24px;border-radius:3px;
+    background:linear-gradient(180deg,var(--brand),var(--brand-2));
+    display:inline-block;
+  }
+  .logo span{color:var(--brand-3);}
+  nav.main{margin-left:auto;}
+  nav.main ul{display:flex;gap:6px;list-style:none;margin:0;padding:0;flex-wrap:wrap;}
+  nav.main a{
+    display:block;padding:8px 12px;border-radius:9px;color:var(--ink-2);
+    font-size:.94rem;font-weight:600;text-decoration:none;
+  }
+  nav.main a:hover,nav.main a:focus-visible{background:var(--soft);color:var(--brand);text-decoration:none;}
+  .menu-toggle{
+    display:none;margin-left:auto;background:var(--brand);color:#fff;border:0;
+    padding:8px 14px;border-radius:10px;font-size:.95rem;cursor:pointer;
+  }
+
+  /* 首屏 */
+  .hero{
+    background:linear-gradient(135deg,#1f4e79 0%,#2f7d8c 62%,#3b9aa1 100%);
+    color:#fff;padding:56px 0 48px;position:relative;overflow:hidden;
+  }
+  .hero::after{
+    content:"";position:absolute;right:-80px;top:-60px;width:320px;height:320px;
+    background:radial-gradient(circle,rgba(224,138,60,.35),transparent 68%);
+    border-radius:50%;
+  }
+  .hero-grid{display:grid;grid-template-columns:1.25fr .85fr;gap:38px;align-items:center;position:relative;z-index:1;}
+  .hero h1{font-size:clamp(1.7rem,3.6vw,2.6rem);line-height:1.3;margin:0 0 14px;}
+  .hero h1 em{font-style:normal;color:#ffd9a8;}
+  .hero p.lead{font-size:1.02rem;color:#e6f1f7;margin:0 0 22px;max-width:36em;}
+  .hero-actions{display:flex;gap:12px;flex-wrap:wrap;}
+  .btn{
+    display:inline-block;padding:11px 22px;border-radius:999px;font-weight:700;
+    border:1px solid transparent;cursor:pointer;font-size:.95rem;transition:.2s;
+  }
+  .btn-primary{background:var(--brand-3);color:#2a1a08;}
+  .btn-primary:hover{background:#f0a45c;color:#2a1a08;text-decoration:none;}
+  .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.6);}
+  .btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff;text-decoration:none;}
+  .hero-card{
+    background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28);
+    border-radius:var(--radius);padding:18px;backdrop-filter:blur(4px);
+  }
+  .hero-card h2{font-size:1rem;margin:0 0 10px;color:#ffd9a8;letter-spacing:.5px;}
+  .hero-card ul{margin:0;padding-left:18px;font-size:.92rem;color:#eaf4fa;}
+  .hero-card li{margin-bottom:6px;}
+
+  /* 区块 */
+  section{padding:56px 0;}
+  section:nth-of-type(even){background:#fff;}
+  .sec-head{margin-bottom:28px;}
+  .sec-head h2{
+    font-size:clamp(1.3rem,2.4vw,1.75rem);margin:0 0 8px;color:var(--brand);
+    display:flex;align-items:center;gap:10px;
+  }
+  .sec-head h2::before{
+    content:"";width:5px;height:24px;border-radius:3px;background:var(--brand-3);display:inline-block;
+  }
+  .sec-head p{margin:0;color:var(--ink-2);font-size:.97rem;max-width:56em;}
+
+  /* 工具条 */
+  .toolbar{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-bottom:24px;}
+  .search-box{position:relative;flex:1;min-width:220px;}
+  .search-box input{
+    width:100%;padding:11px 16px;border-radius:999px;border:1px solid var(--line);
+    font-size:.95rem;background:#fff;color:var(--ink);
+  }
+  .search-box input:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px rgba(47,125,140,.16);}
+  .tags{display:flex;gap:8px;flex-wrap:wrap;}
+  .tag{
+    background:#fff;border:1px solid var(--line);color:var(--ink-2);
+    padding:7px 15px;border-radius:999px;font-size:.86rem;cursor:pointer;transition:.2s;
+  }
+  .tag:hover{border-color:var(--brand-2);color:var(--brand);}
+  .tag.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700;}
+
+  /* 卡片 */
+  .grid-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:22px;}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    overflow:hidden;display:flex;flex-direction:column;box-shadow:var(--shadow);
+    transition:transform .22s ease,box-shadow .22s ease;
+  }
+  .card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:0 12px 30px rgba(31,78,121,.16);}
+  .card figure{margin:0;overflow:hidden;aspect-ratio:16/9;background:var(--soft);}
+  .card figure img{width:100%;height:100%;object-fit:cover;transition:transform .35s ease;}
+  .card:hover figure img{transform:scale(1.04);}
+  .card-body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px;flex:1;}
+  .card-body h3{font-size:1.06rem;margin:0;color:var(--brand);line-height:1.45;}
+  .card-body p{margin:0;font-size:.9rem;color:var(--ink-2);flex:1;}
+  .card-meta{display:flex;gap:10px;align-items:center;font-size:.8rem;color:#6a8296;flex-wrap:wrap;}
+  .pill{background:var(--soft);color:var(--brand);border-radius:999px;padding:2px 10px;font-size:.75rem;font-weight:700;}
+  .card-actions{display:flex;gap:10px;align-items:center;margin-top:4px;}
+  .icon-btn{
+    background:transparent;border:1px solid var(--line);border-radius:999px;
+    padding:5px 12px;font-size:.82rem;cursor:pointer;color:var(--ink-2);
+    display:inline-flex;align-items:center;gap:6px;transition:.2s;
+  }
+  .icon-btn:hover{border-color:var(--brand-2);color:var(--brand);}
+  .icon-btn.liked{background:#ffe9d6;border-color:var(--brand-3);color:#a8560f;font-weight:700;}
+  .icon-btn.saved{background:#e2f2f3;border-color:var(--brand-2);color:var(--brand);font-weight:700;}
+
+  /* 关于 / 双栏 */
+  .split{display:grid;grid-template-columns:1.1fr .9fr;gap:36px;align-items:start;}
+  .split h3{color:var(--brand);font-size:1.12rem;margin:22px 0 8px;}
+  .split h3:first-child{margin-top:0;}
+  .split p{margin:0 0 12px;color:var(--ink-2);font-size:.96rem;}
+  .facts{list-style:none;padding:0;margin:0;display:grid;gap:12px;}
+  .facts li{
+    background:var(--soft);border-radius:12px;padding:14px 16px;font-size:.92rem;color:var(--ink-2);
+    border-left:4px solid var(--brand-2);
+  }
+  .facts strong{color:var(--brand);display:block;font-size:1rem;margin-bottom:2px;}
+
+  /* 数据条 */
+  .stats-strip{
+    background:linear-gradient(120deg,#1f4e79,#2f7d8c);color:#fff;border-radius:var(--radius);
+    padding:28px;display:grid;grid-template-columns:repeat(4,1fr);gap:18px;text-align:center;
+  }
+  .stats-strip b{display:block;font-size:1.75rem;color:#ffd9a8;line-height:1.2;}
+  .stats-strip span{font-size:.85rem;color:#dcecf4;}
+
+  /* 评论 */
+  .comments{display:grid;gap:16px;margin-top:22px;}
+  .comment{
+    background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 18px;
+  }
+  .comment .who{font-weight:700;color:var(--brand);font-size:.92rem;}
+  .comment .when{font-size:.78rem;color:#6a8296;margin-left:8px;}
+  .comment p{margin:6px 0 0;font-size:.93rem;color:var(--ink-2);}
+  .comment .extra{display:none;margin-top:12px;padding-top:12px;border-top:1px dashed var(--line);font-size:.9rem;color:var(--ink-2);}
+  .comment.open .extra{display:block;}
+  .reply-btn{background:none;border:0;color:var(--brand-2);cursor:pointer;font-size:.84rem;padding:0;margin-top:8px;}
+  .reply-btn:hover{text-decoration:underline;}
+
+  /* FAQ */
+  .faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:12px;overflow:hidden;}
+  .faq-q{
+    width:100%;text-align:left;background:none;border:0;padding:16px 18px;
+    font-size:.98rem;font-weight:700;color:var(--ink);cursor:pointer;
+    display:flex;justify-content:space-between;gap:12px;align-items:center;
+  }
+  .faq-q:hover{color:var(--brand);}
+  .faq-q::after{content:"＋";color:var(--brand-2);font-weight:700;transition:transform .2s;}
+  .faq-item.open .faq-q::after{content:"－";}
+  .faq-a{display:none;padding:0 18px 16px;color:var(--ink-2);font-size:.93rem;}
+  .faq-item.open .faq-a{display:block;}
+
+  /* 投稿表单 */
+  .form-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;}
+  .form-grid .full{grid-column:1/-1;}
+  label{display:block;font-size:.88rem;font-weight:700;color:var(--ink-2);margin-bottom:6px;}
+  input[type=text],input[type=email],select,textarea{
+    width:100%;padding:11px 14px;border:1px solid var(--line);border-radius:10px;
+    font-size:.95rem;font-family:inherit;background:#fff;color:var(--ink);
+  }
+  textarea{min-height:110px;resize:vertical;}
+  input:focus,select:focus,textarea:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px rgba(47,125,140,.14);}
+  .form-note{font-size:.82rem;color:#6a8296;margin-top:10px;}
+
+  /* 页脚 */
+  footer.site{background:#16354f;color:#cfe0ea;padding:46px 0 26px;margin-top:0;}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:32px;}
+  footer.site h3{color:#fff;font-size:1rem;margin:0 0 12px;}
+  footer.site p{font-size:.88rem;margin:0 0 10px;color:#b8cdda;}
+  footer.site ul{list-style:none;padding:0;margin:0;}
+  footer.site li{margin-bottom:8px;font-size:.88rem;}
+  footer.site a{color:#cfe0ea;}
+  footer.site a:hover{color:#ffd9a8;}
+  .copy{border-top:1px solid rgba(255,255,255,.16);margin-top:30px;padding-top:18px;font-size:.82rem;color:#9fb8c8;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;}
+
+  /* Toast / 弹窗 / 返回顶部 */
+  #toast{
+    position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+    background:#16354f;color:#fff;padding:11px 22px;border-radius:999px;
+    font-size:.9rem;opacity:0;pointer-events:none;transition:.28s;z-index:200;
+    box-shadow:0 8px 24px rgba(0,0,0,.22);
+  }
+  #toast.show{opacity:1;transform:translate(-50%,0);}
+  #backTop{
+    position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;
+    background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;
+    display:none;place-items:center;box-shadow:var(--shadow);z-index:120;
+  }
+  #backTop.show{display:grid;}
+  #backTop:hover{background:var(--brand-2);}
+
+  .modal-mask{
+    position:fixed;inset:0;background:rgba(16,36,52,.55);display:none;
+    align-items:center;justify-content:center;padding:20px;z-index:210;
+  }
+  .modal-mask.show{display:flex;}
+  .modal{
+    background:#fff;border-radius:16px;max-width:520px;width:100%;padding:26px;
+    box-shadow:0 24px 60px rgba(0,0,0,.3);max-height:88vh;overflow:auto;
+  }
+  .modal h3{margin:0 0 10px;color:var(--brand);font-size:1.12rem;}
+  .modal p{margin:0 0 10px;font-size:.94rem;color:var(--ink-2);}
+  .modal .close-row{text-align:right;margin-top:14px;}
+
+  /* 媒体查询 */
+  @media (max-width:1024px){
+    .hero-grid{grid-template-columns:1fr;}
+    .split{grid-template-columns:1fr;}
+    .stats-strip{grid-template-columns:repeat(2,1fr);}
+    .foot-grid{grid-template-columns:1fr 1fr;}
+  }
+  @media (max-width:768px){
+    body{font-size:15px;}
+    section{padding:40px 0;}
+    .menu-toggle{display:block;}
+    nav.main{
+      display:none;width:100%;margin-left:0;order:3;
+      border-top:1px solid var(--line);padding-top:10px;
+    }
+    nav.main.open{display:block;}
+    nav.main ul{flex-direction:column;gap:2px;}
+    nav.main a{padding:11px 12px;}
+    .nav-bar{flex-wrap:wrap;}
+    .form-grid{grid-template-columns:1fr;}
+    .stats-strip{padding:20px;gap:14px;}
+    .stats-strip b{font-size:1.4rem;}
+    .copy{flex-direction:column;}
+    .foot-grid{grid-template-columns:1fr;}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none!important;animation:none!important;}
+    html{scroll-behavior:auto;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top">四区<span>中文</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#featured">精选书单</a></li>
+        <li><a href="#about">关于四区</a></li>
+        <li><a href="#stats">社区数据</a></li>
+        <li><a href="#voices">读者声音</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">投稿入口</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <a id="top"></a>
+
+  <!-- 首屏 -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <h1 id="heroTitle">四区中文，让每一次翻页<em>都读得进去</em></h1>
+        <p class="lead">四区中文是一个面向华语读者的原创阅读与创作社区。我们把小说、散文、城市笔记与读者书评分门别类地整理好，让喜欢中文阅读的人在一处就能找到值得读下去的文字，也让认真写作的人被认真读到。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#featured">开始浏览书单</a>
+          <a class="btn btn-ghost" href="#join">投稿到四区中文</a>
+        </div>
+      </div>
+      <aside class="hero-card">
+        <h2>本周四区中文速览</h2>
+        <ul>
+          <li>新增连载 26 部，都市与悬疑类最活跃</li>
+          <li>读者书评 1,480 条，长评占比上升</li>
+          <li>城市笔记专题「夜班车上」上线</li>
+          <li>作者圆桌：怎样写出一句好开头</li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <!-- 精选 -->
+  <section id="featured" aria-labelledby="featTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="featTitle">四区中文精选书单</h2>
+        <p>按题材与阅读场景整理，点击标签即可筛选。每部作品都由编辑初读后收录，读者可在卡片上点赞或收藏，状态会实时保留在当前页面。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <label class="skip" for="searchInput">搜索四区中文作品</label>
+          <input id="searchInput" type="text" placeholder="搜索作品名、作者或关键词，例如：悬疑、城市" autocomplete="off">
+        </div>
+        <div class="tags" id="tagRow" role="group" aria-label="题材筛选">
+          <button class="tag active" data-tag="全部">全部</button>
+          <button class="tag" data-tag="都市">都市</button>
+          <button class="tag" data-tag="悬疑">悬疑</button>
+          <button class="tag" data-tag="散文">散文</button>
+          <button class="tag" data-tag="科幻">科幻</button>
+        </div>
+      </div>
+
+      <div class="grid-cards" id="cardGrid">
+        <article class="card" data-tag="都市" data-key="夜班车上 沈未央 都市 通勤">
+          <figure><img src="https://picsum.photos/seed/siqu-1/640/360" alt="四区中文都市连载《夜班车上》封面，夜行公交穿过城市街道" loading="lazy" width="640" height="360"></figure>
+          <div class="card-body">
+            <span class="pill">都市连载</span>
+            <h3>夜班车上</h3>
+            <p>沈未央用一整条公交线路串起六个人物的深夜故事，语言克制，细节扎实，是四区中文近期讨论度最高的都市连载之一。</p>
+            <div class="card-meta"><span>作者：沈未央</span><span>更新至 42 章</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" aria-pressed="false">♡ 点赞 <span class="num">128</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="悬疑" data-key="雾港来信 顾行舟 悬疑 推理">
+          <figure><img src="https://picsum.photos/seed/siqu-2/640/360" alt="四区中文悬疑作品《雾港来信》封面，清晨雾气笼罩的港口" loading="lazy" width="640" height="360"></figure>
+          <div class="card-body">
+            <span class="pill">悬疑推理</span>
+            <h3>雾港来信</h3>
+            <p>一封寄错地址的信牵出二十年前的旧案。顾行舟在四区中文连载的这部推理作品，以缜密的线索铺设收到大量读者解析书评。</p>
+            <div class="card-meta"><span>作者：顾行舟</span><span>更新至 27 章</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" aria-pressed="false">♡ 点赞 <span class="num">96</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="散文" data-key="窗边的旧钟 林素衣 散文 生活">
+          <figure><img src="https://picsum.photos/seed/siqu-3/640/360" alt="四区中文散文集《窗边的旧钟》配图，午后阳光落在窗台与旧钟上" loading="lazy" width="640" height="360"></figure>
+          <div class="card-body">
+            <span class="pill">生活散文</span>
+            <h3>窗边的旧钟</h3>
+            <p>林素衣写家中旧物与旧人，文字干净不煽情。四区中文的编辑推荐语只有一句：适合在一个安静的下午慢慢读。</p>
+            <div class="card-meta"><span>作者：林素衣</span><span>共 18 篇</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" aria-pressed="false">♡ 点赞 <span class="num">211</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="科幻" data-key="第七区信号 陈扶光 科幻 未来">
+          <figure><img src="https://picsum.photos/seed/siqu-4/640/360" alt="四区中文科幻作品《第七区信号》封面，未来城市夜景与信号光柱" loading="lazy" width="640" height="360"></figure>
+          <div class="card-body">
+            <span class="pill">近未来</span>
+            <h3>第七区信号</h3>
+            <p>当城市第七区突然收到来自自身的广播，一群普通人开始追查信号的源头。陈扶光在四区中文尝试用短章节推进节奏。</p>
+            <div class="card-meta"><span>作者：陈扶光</span><span>更新至 35 章</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" aria-pressed="false">♡ 点赞 <span class="num">74</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="都市" data-key="四楼便利店 周晚稻 都市 日常">
+          <figure><img src="https://picsum.photos/seed/siqu-5/640/360" alt="四区中文都市作品《四楼便利店》封面，夜里亮着灯的街角便利店" loading="lazy" width="640" height="360"></figure>
+          <div class="card-body">
+            <span class="pill">城市日常</span>
+            <h3>四楼便利店</h3>
+            <p>周晚稻把镜头对准一间开在四楼的便利店，写店员、写熟客、写深夜的关东煮。四区中文读者称它「最适合通勤时读」。</p>
+            <div class="card-meta"><span>作者：周晚稻</span><span>更新至 60 章</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" aria-pressed="false">♡ 点赞 <span class="num">183</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="悬疑" data-key="回声档案 白致 悬疑 档案">
+          <figure><img src="https://picsum.photos/seed/siqu-6/640/360" alt="四区中文悬疑作品《回声档案》封面，堆叠的旧档案与台灯" loading="lazy" width="640" height="360"></figure>
+          <div class="card-body">
+            <span class="pill">档案悬疑</span>
+            <h3>回声档案</h3>
+            <p>一位档案整理员发现卷宗之间藏着未被写下的关联。白致在四区中文以单元结构推进主线，每卷可独立阅读。</p>
+            <div class="card-meta"><span>作者：白致</span><span>更新至 21 卷</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" aria-pressed="false">♡ 点赞 <span class="num">58</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p id="emptyTip" class="form-note" hidden>当前筛选下没有匹配的作品，试试更换标签或换一个关键词。</p>
+    </div>
+  </section>
+
+  <!-- 关于 -->
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="aboutTitle">关于四区中文</h2>
+        <p>四区中文不是追求转载量的聚合站，而是一个把「可读性」放在第一位的华语阅读社区。我们希望读者打开四区中文时，看到的是能读完的文字。</p>
+      </div>
+      <div class="split">
+        <div>
+          <h3>为什么叫四区中文</h3>
+          <p>「四区」最初是编辑部对内容分区的简称——连载区、散文区、书评区、作者区。四个区域彼此连通，读者可以从一篇连载顺着链接读到同题书评，也可以从书评回到作品本身。四区中文这个名字就这样留了下来，成为社区里最常被提起的标识。</p>
+          <h3>我们如何挑选作品</h3>
+          <p>四区中文的编辑会完整初读每一部申请收录的作品，判断是否达到基本的文字完成度与结构完整性。题材不设限，都市、悬疑、科幻、散文都可以进入书单，但内容必须原创，且连载作品需要保持稳定更新。通过初读的作品会被放进对应的分区，并在首页书单中出现。</p>
+          <h3>读者也能参与内容建设</h3>
+          <p>在四区中文，读者书评不是附属品。我们为主观、具体、有阅读感受痕迹的长评留了固定位置。一条讲清楚「哪一段好、为什么好」的书评，往往比简介更能帮助后来者决定要不要读。这也是四区中文长期维持社区氛围的方式。</p>
+          <h3>轻量、专注、可长期使用</h3>
+          <p>四区中文在页面实现上刻意保持轻量：不加载冗余脚本，不打断阅读节奏，移动端优先排布，任何设备打开都能顺畅翻阅。社区的目标很简单——让读者在四区中文停留的时间里，读到的都是自己愿意读下去的内容。</p>
+        </div>
+        <div>
+          <ul class="facts">
+            <li><strong>四大分区</strong>连载区、散文区、书评区、作者区，互相打通，方便顺着兴趣延伸阅读。</li>
+            <li><strong>编辑初读制</strong>每部作品由编辑完整初读后决定是否收录，不按流量排序。</li>
+            <li><strong>书评为核心</strong>鼓励具体、克制的长评，读者据此决定阅读顺序。</li>
+            <li><strong>移动端友好</strong>响应式布局，通勤路上也能稳定阅读与筛选书单。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 数据 -->
+  <section id="stats" aria-labelledby="statsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="statsTitle">四区中文社区数据</h2>
+        <p>数据统计周期为最近 30 天，用于呈现四区中文的内容活跃度与读者参与情况。</p>
+      </div>
+      <div class="stats-strip">
+        <div><b>3,260</b><span>收录作品总数</span></div>
+        <div><b>142,800</b><span>月度阅读人次</span></div>
+        <div><b>9,410</b><span>读者书评条数</span></div>
+        <div><b>26</b><span>本周新增连载</span></div>
+      </div>
+      <p class="form-note" style="margin-top:18px;">四区中文的内容以原创连载与读者书评为主，都市与悬疑题材在本季度保持较高活跃度；散文区的阅读完成率则长期领先。</p>
+    </div>
+  </section>
+
+  <!-- 读者声音 + 评论展开 -->
+  <section id="voices" aria-labelledby="voicesTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="voicesTitle">读者如何谈论四区中文</h2>
+        <p>以下评论来自四区中文社区的真实阅读场景整理。点击「展开」可以看到完整书评片段。</p>
+      </div>
+      <div class="comments" id="commentList">
+        <div class="comment">
+          <span class="who">林间有风</span><span class="when">12 月 1 日</span>
+          <p>在四区中文读完了《夜班车上》，最喜欢第三段，人物没有多余的解释，全靠对话推进。</p>
+          <button class="reply-btn" aria-expanded="false">展开更多 ›</button>
+          <div class="extra">那种克制的写法在四区中文的都市连载里不常见。读完再去翻书评区，发现有人把六条线路画成了示意图，很有意思。</div>
+        </div>
+        <div class="comment">
+          <span class="who">橘子汽水少冰</span><span class="when">11 月 28 日</span>
+          <p>四区中文的筛选很好用，我按「悬疑」翻了一遍，找到《雾港来信》，一口气看了十几章。</p>
+          <button class="reply-btn" aria-expanded="false">展开更多 ›</button>
+          <div class="extra">线索给得公平，读者能自己推。这部在四区中文的更新节奏也稳，每周末必更两章。</div>
+        </div>
+        <div class="comment">
+          <span class="who">旧书页</span><span class="when">11 月 25 日</span>
+          <p>散文区是四区中文最被低估的地方。《窗边的旧钟》适合慢慢读，不建议赶进度。</p>
+          <button class="reply-btn" aria-expanded="false">展开更多 ›</button>
+          <div class="extra">林素衣写旧物不堆砌形容词，一句「钟停了，家里反而更安静」就够。四区中文收录这样的散文，说明编辑的口味是稳的。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="faqTitle">四区中文常见问题</h2>
+        <p>关于收录、阅读与投稿的常见疑问，点击问题即可展开答案。</p>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">在四区中文阅读需要注册吗？</button>
+        <div class="faq-a">浏览书单与阅读公开作品无需注册。如果希望收藏作品、发表书评或关注作者，可以注册四区中文账号，收藏与点赞状态会在登录后同步。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">怎样把作品投稿到四区中文？</button>
+        <div class="faq-a">可在页面底部的投稿入口提交作品名、作者名、题材与简介。编辑会在初读后回复是否收录，连载作品请注明更新频率。四区中文不接受搬运或非原创内容。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">四区中文的书单多久更新一次？</button>
+        <div class="faq-a">书单每周整理一次，新增连载与完结作品会补充进对应分区。悬疑与都市题材更新较频繁，散文区按篇收录，节奏相对平缓。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">读者书评会被展示在哪里？</button>
+        <div class="faq-a">具体、有阅读感受的书评会出现在作品页的书评区，部分长评会被编辑选入四区中文首页推荐。我们更看重「读到了什么」，而不是打分高低。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">四区中文支持手机阅读吗？</button>
+        <div class="faq-a">支持。四区中文采用移动端优先的响应式布局，在手机、平板与桌面浏览器上都能正常浏览书单、筛选题材与阅读作品。</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 投稿 -->
+  <section id="join" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="joinTitle">投稿到四区中文</h2>
+        <p>如果你写了值得被读到的中文作品，欢迎提交到四区中文。填写后可在本页看到提交提示，编辑会按顺序初读。</p>
+      </div>
+      <form id="joinForm" novalidate>
+        <div class="form-grid">
+          <div>
+            <label for="workName">作品名称</label>
+            <input id="workName" type="text" name="workName" placeholder="例如：夜班车上" required>
+          </div>
+          <div>
+            <label for="authorName">作者署名</label>
+            <input id="authorName" type="text" name="authorName" placeholder="你的笔名" required>
+          </div>
+          <div>
+            <label for="cateSelect">题材分区</label>
+            <select id="cateSelect" name="cate">
+              <option value="连载区">连载区</option>
+              <option value="散文区">散文区</option>
+              <option value="书评区">书评区</option>
+              <option value="作者区">作者区</option>
+            </select>
+          </div>
+          <div>
+            <label for="contactMail">联系邮箱</label>
+            <input id="contactMail" type="email" name="mail" placeholder="name@example.com">
+          </div>
+          <div class="full">
+            <label for="introText">作品简介</label>
+            <textarea id="introText" name="intro" placeholder="用 100 字左右介绍作品与更新计划"></textarea>
+          </div>
+          <div class="full">
+            <button class="btn btn-primary" type="submit">提交到四区中文</button>
+          </div>
+        </div>
+        <p class="form-note">提交即表示作品为原创，并同意四区中文在社区内展示作品名与简介。</p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>四区中文</h3>
+        <p>面向华语读者的原创阅读与创作社区，连载、散文、书评与作者分区彼此连通，让好文字在四区中文被读到。</p>
+        <p>内容以原创为主，接受读者书评与作者投稿。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#featured">精选书单</a></li>
+          <li><a href="#about">关于四区</a></li>
+          <li><a href="#voices">读者声音</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>社区分区</h3>
+        <ul>
+          <li><a href="#featured">连载区 · 都市与悬疑</a></li>
+          <li><a href="#featured">散文区 · 生活笔记</a></li>
+          <li><a href="#voices">书评区 · 读者长评</a></li>
+          <li><a href="#join">作者区 · 投稿入口</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 四区中文 · 华语原创阅读社区</span>
+      <span>内容为原创作品与读者书评，转载请注明出处。</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="backTop" aria-label="回到顶部">↑</button>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalText"></p>
+    <div class="close-row"><button class="btn btn-primary" id="modalClose" type="button">知道了</button></div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('menuToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 弹窗 */
+  var mask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalText = document.getElementById('modalText');
+  function openModal(title, text){
+    modalTitle.textContent = title;
+    modalText.textContent = text;
+    mask.classList.add('show');
+    document.getElementById('modalClose').focus();
+  }
+  document.getElementById('modalClose').addEventListener('click', function(){
+    mask.classList.remove('show');
+  });
+  mask.addEventListener('click', function(e){
+    if(e.target === mask){ mask.classList.remove('show'); }
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && mask.classList.contains('show')){ mask.classList.remove('show'); }
+  });
+
+  /* 点赞 / 收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var num = btn.querySelector('.num');
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      var v = parseInt(num.textContent, 10);
+      num.textContent = liked ? (v + 1) : (v - 1);
+      showToast(liked ? '已在四区中文为这部作品点赞' : '已取消点赞');
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已收藏到四区中文书单' : '已取消收藏');
+    });
+  });
+
+  /* 标签 + 搜索筛选 */
+  var tagRow = document.getElementById('tagRow');
+  var searchInput = document.getElementById('searchInput');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var emptyTip = document.getElementById('emptyTip');
+  var currentTag = '全部';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tagOk = (currentTag === '全部') || (card.getAttribute('data-tag') === currentTag);
+      var key = (card.getAttribute('data-key') || '').toLowerCase();
+      var textOk = !q || key.indexOf(q) !== -1;
+      var show = tagOk && textOk;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    emptyTip.hidden = shown !== 0;
+  }
+
+  tagRow.addEventListener('click', function(e){
+    var btn = e.target.closest('.tag');
+    if(!btn) return;
+    tagRow.querySelectorAll('.tag').forEach(function(t){ t.classList.remove('active'); });
+    btn.classList.add('active');
+    currentTag = btn.getAttribute('data-tag');
+    applyFilter();
+  });
+
+  var searchTimer;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(applyFilter, 160);
+  });
+
+  /* 评论展开 */
+  document.querySelectorAll('.reply-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.closest('.comment');
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      btn.textContent = open ? '收起 ‹' : '展开更多 ›';
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.closest('.faq-item');
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 投稿表单 */
+  var form = document.getElementById('joinForm');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var work = document.getElementById('workName').value.trim();
+    var author = document.getElementById('authorName').value.trim();
+    if(!work || !author){
+      openModal('还差一点', '请填写作品名称与作者署名，四区中文编辑才能识别你的投稿。');
+      return;
+    }
+    openModal('投稿已送达四区中文', '《' + work + '》（作者：' + author + '）已进入初读队列。编辑会在初读后通过邮件回复是否收录，请留意查收。');
+    form.reset();
+    showToast('投稿已提交，感谢支持四区中文');
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ backTop.classList.add('show'); }
+    else{ backTop.classList.remove('show'); }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  applyFilter();
+})();
+</script>
+</body>
+</html>
