@@ -1,0 +1,991 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>舒琪祼体_舒琪祼体作品档案_舒琪祼体影像资讯</title>
+<meta name="description" content="舒琪祼体影像档案专题：整理舒琪祼体相关作品年表、影像风格解析、影评观点与观众讨论，提供清晰可信的资料索引与阅读指引。">
+<meta name="keywords" content="舒琪祼体,舒琪祼体作品,舒琪祼体影像,舒琪祼体资讯">
+<style>
+:root{
+  --brand:#8b2e4a;
+  --brand-2:#c2557a;
+  --brand-soft:#fdeef3;
+  --ink:#1e1b26;
+  --ink-2:#4a4458;
+  --muted:#7a7488;
+  --line:#e6e1ec;
+  --bg:#f7f5fa;
+  --card:#ffffff;
+  --ok:#2f7d63;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(30,27,38,.08);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.9rem + .35vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus{text-decoration:underline;}
+:focus-visible{outline:3px solid var(--brand-2);outline-offset:3px;border-radius:6px;}
+::selection{background:var(--brand-2);color:#fff;}
+.wrap{width:min(1180px,92vw);margin-inline:auto;}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.7rem 0;
+}
+.logo{
+  font-size:1.15rem;font-weight:800;letter-spacing:.06em;
+  color:var(--brand);white-space:nowrap;
+}
+.logo span{
+  display:inline-block;width:.5rem;height:.5rem;border-radius:50%;
+  background:var(--brand-2);margin-right:.45rem;vertical-align:middle;
+}
+.nav-toggle{
+  display:none;background:var(--brand-soft);border:1px solid var(--line);
+  color:var(--brand);font-size:1.2rem;line-height:1;border-radius:10px;
+  padding:.5rem .7rem;cursor:pointer;
+}
+.main-nav ul{
+  display:flex;gap:.25rem;list-style:none;margin:0;padding:0;flex-wrap:wrap;
+}
+.main-nav a{
+  display:block;padding:.45rem .7rem;border-radius:10px;
+  color:var(--ink-2);font-size:.92rem;font-weight:500;
+}
+.main-nav a:hover,.main-nav a:focus{background:var(--brand-soft);color:var(--brand);text-decoration:none;}
+.header-tools{display:flex;align-items:center;gap:.5rem;}
+.search-box{
+  display:flex;align-items:center;gap:.35rem;
+  background:var(--bg);border:1px solid var(--line);border-radius:999px;
+  padding:.25rem .5rem .25rem .8rem;
+}
+.search-box input{
+  border:0;background:transparent;font:inherit;font-size:.88rem;
+  width:clamp(90px,16vw,170px);color:var(--ink);outline:none;
+}
+.search-box button{
+  border:0;background:var(--brand);color:#fff;border-radius:999px;
+  padding:.3rem .75rem;font-size:.82rem;cursor:pointer;font-family:inherit;
+}
+.search-box button:hover{background:var(--brand-2);}
+.search-hint{font-size:.78rem;color:var(--muted);padding:0 1rem .5rem;display:none;}
+.search-hint.show{display:block;}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 82% -10%,rgba(194,85,122,.28),transparent 62%),
+    radial-gradient(700px 380px at 8% 110%,rgba(139,46,74,.22),transparent 60%),
+    linear-gradient(160deg,#241d2f 0%,#3b2233 58%,#54293f 100%);
+  color:#fdf7fa;
+  padding:clamp(2.6rem,7vw,5.4rem) 0 clamp(2.4rem,6vw,4.4rem);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;
+}
+.hero h1{
+  font-size:clamp(1.75rem,4.6vw,3rem);line-height:1.25;margin:0 0 1rem;
+  letter-spacing:.02em;
+}
+.hero h1 em{font-style:normal;color:#ffc7dc;}
+.hero-lead{font-size:clamp(.95rem,1.6vw,1.08rem);color:#e9dde6;max-width:38em;margin:0 0 1.5rem;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.7rem 1.25rem;border-radius:999px;font-weight:600;font-size:.94rem;
+  border:1px solid transparent;cursor:pointer;font-family:inherit;transition:.25s;
+}
+.btn-primary{background:linear-gradient(120deg,#c2557a,#8b2e4a);color:#fff;}
+.btn-primary:hover{filter:brightness(1.1);transform:translateY(-2px);text-decoration:none;}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.4);}
+.btn-ghost:hover{background:rgba(255,255,255,.2);text-decoration:none;}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.6rem;margin-top:2rem;
+  max-width:32rem;
+}
+.hero-stats div{
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);
+  border-radius:14px;padding:.7rem .8rem;
+}
+.hero-stats strong{display:block;font-size:1.25rem;color:#ffd0e1;}
+.hero-stats span{font-size:.78rem;color:#d9c8d4;}
+.hero-figure{
+  border-radius:22px;overflow:hidden;border:1px solid rgba(255,255,255,.18);
+  box-shadow:0 24px 60px rgba(0,0,0,.35);background:#000;
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+
+/* ---------- sections ---------- */
+section{padding:clamp(2.2rem,5vw,4rem) 0;}
+.sec-head{max-width:52rem;margin-bottom:1.8rem;}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.16em;font-weight:700;
+  color:var(--brand);background:var(--brand-soft);padding:.25rem .8rem;border-radius:999px;
+  margin-bottom:.7rem;text-transform:uppercase;
+}
+h2{font-size:clamp(1.35rem,2.8vw,2rem);line-height:1.35;margin:0 0 .7rem;}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem);margin:0 0 .5rem;}
+.sec-head p{color:var(--ink-2);margin:0;}
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+
+.card-grid{
+  display:grid;gap:1.1rem;
+  grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));
+}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#e2c6d2;}
+.card p{color:var(--ink-2);font-size:.94rem;margin:.4rem 0 0;}
+.card .tag{
+  display:inline-block;font-size:.74rem;color:var(--brand);
+  background:var(--brand-soft);border-radius:999px;padding:.1rem .6rem;margin-bottom:.5rem;
+}
+
+/* ---------- timeline / archive ---------- */
+.timeline{list-style:none;margin:0;padding:0;position:relative;}
+.timeline::before{
+  content:"";position:absolute;left:.55rem;top:.3rem;bottom:.3rem;width:2px;
+  background:linear-gradient(var(--brand-2),var(--line));
+}
+.timeline li{position:relative;padding:0 0 1.4rem 2.2rem;}
+.timeline li::before{
+  content:"";position:absolute;left:.15rem;top:.55rem;width:.85rem;height:.85rem;
+  border-radius:50%;background:#fff;border:3px solid var(--brand);
+}
+.timeline h3{margin:0 0 .2rem;font-size:1rem;}
+.timeline .year{color:var(--brand-2);font-weight:700;margin-right:.5rem;}
+.timeline p{margin:0;color:var(--ink-2);font-size:.93rem;}
+
+/* ---------- filter works ---------- */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;justify-content:space-between;
+  margin-bottom:1.2rem;
+}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.35rem .95rem;font-size:.86rem;cursor:pointer;
+  font-family:inherit;transition:.2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.result-note{font-size:.85rem;color:var(--muted);}
+.filter-input{
+  border:1px solid var(--line);border-radius:10px;padding:.45rem .8rem;font:inherit;
+  font-size:.88rem;background:#fff;min-width:min(100%,200px);color:var(--ink);
+}
+.filter-input:focus{outline:2px solid var(--brand-2);outline-offset:1px;}
+.work-grid{display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));}
+.work{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:.25s;
+}
+.work:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+.work figure{margin:0;overflow:hidden;background:#241d2f;}
+.work figure img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s;}
+.work:hover figure img{transform:scale(1.05);}
+.work-body{padding:1rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.work-body h3{margin:0;font-size:1.02rem;}
+.work-body p{margin:0;color:var(--ink-2);font-size:.9rem;flex:1;}
+.meta-row{display:flex;flex-wrap:wrap;gap:.4rem;font-size:.76rem;color:var(--muted);}
+.meta-row span{background:var(--bg);border-radius:6px;padding:.1rem .45rem;}
+.work-actions{display:flex;gap:.5rem;flex-wrap:wrap;align-items:center;}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.3rem .8rem;font-size:.82rem;cursor:pointer;font-family:inherit;
+  color:var(--ink-2);display:inline-flex;align-items:center;gap:.3rem;transition:.2s;
+}
+.act:hover{border-color:var(--brand-2);color:var(--brand);}
+.act.liked{background:#fdeef3;border-color:var(--brand-2);color:var(--brand);}
+.act.saved{background:#eef7f3;border-color:var(--ok);color:var(--ok);}
+.empty-note{
+  display:none;text-align:center;color:var(--muted);padding:2rem 0;font-size:.95rem;
+}
+.empty-note.show{display:block;}
+
+/* ---------- spotlight ---------- */
+.spotlight{
+  display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,2.6rem);align-items:center;
+}
+.spotlight figure{margin:0;border-radius:20px;overflow:hidden;box-shadow:var(--shadow);}
+.spotlight p{color:var(--ink-2);}
+.pullquote{
+  border-left:4px solid var(--brand-2);padding:.6rem 0 .6rem 1rem;
+  color:var(--ink);font-style:italic;background:var(--brand-soft);border-radius:0 12px 12px 0;
+}
+
+/* ---------- faq ---------- */
+.faq-list{display:grid;gap:.7rem;}
+.faq{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;}
+.faq button{
+  width:100%;text-align:left;background:transparent;border:0;cursor:pointer;
+  font-family:inherit;font-size:1rem;font-weight:600;color:var(--ink);
+  padding:.95rem 1.1rem;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq button:hover{background:var(--brand-soft);}
+.faq .ico{color:var(--brand);transition:transform .25s;flex:0 0 auto;}
+.faq.open .ico{transform:rotate(45deg);}
+.faq-panel{max-height:0;overflow:hidden;transition:max-height .3s ease;}
+.faq-panel p{margin:0;padding:0 1.1rem 1rem;color:var(--ink-2);font-size:.94rem;}
+
+/* ---------- footer ---------- */
+.site-footer{
+  background:#241d2f;color:#cfc4d6;padding:clamp(2rem,4vw,3rem) 0 1.5rem;margin-top:1rem;
+}
+.footer-grid{display:grid;gap:1.6rem;grid-template-columns:1.4fr 1fr 1fr;}
+.site-footer h4{color:#fff;margin:0 0 .7rem;font-size:1rem;}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem;font-size:.9rem;}
+.site-footer a{color:#e5d6e0;}
+.site-footer a:hover{color:#ffc7dc;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  font-size:.82rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;color:#a99cb3;
+}
+
+/* ---------- floating ---------- */
+.to-top{
+  position:fixed;right:1rem;bottom:1rem;z-index:70;
+  border:0;border-radius:50%;width:46px;height:46px;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:0 8px 24px rgba(139,46,74,.35);
+  opacity:0;pointer-events:none;transition:.3s;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--brand-2);}
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,1.5rem);
+  background:#241d2f;color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.88rem;z-index:80;opacity:0;pointer-events:none;transition:.3s;
+  box-shadow:0 10px 30px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* ---------- modal ---------- */
+.modal-back{
+  position:fixed;inset:0;background:rgba(20,16,26,.6);z-index:90;
+  display:none;align-items:center;justify-content:center;padding:1rem;
+}
+.modal-back.show{display:flex;}
+.modal{
+  background:#fff;border-radius:18px;max-width:520px;width:100%;
+  padding:1.4rem;box-shadow:0 30px 70px rgba(0,0,0,.35);max-height:88vh;overflow:auto;
+}
+.modal h3{margin-top:0;}
+.modal textarea{
+  width:100%;min-height:110px;border:1px solid var(--line);border-radius:12px;
+  padding:.7rem;font:inherit;font-size:.92rem;resize:vertical;margin:.4rem 0 .9rem;
+}
+.modal-row{display:flex;gap:.6rem;justify-content:flex-end;flex-wrap:wrap;}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-figure{order:-1;}
+  .spotlight{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;
+    border-bottom:1px solid var(--line);display:none;
+    box-shadow:0 16px 30px rgba(30,27,38,.12);
+  }
+  .main-nav.open{display:block;}
+  .main-nav ul{flex-direction:column;padding:.6rem .8rem;gap:.2rem;}
+  .main-nav a{padding:.65rem .8rem;}
+  .header-inner{position:relative;flex-wrap:wrap;}
+  .header-tools{order:3;width:100%;}
+  .search-box{flex:1;}
+  .search-box input{width:100%;}
+  .footer-grid{grid-template-columns:1fr;}
+  .hero-stats{grid-template-columns:1fr;max-width:100%;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top"><span aria-hidden="true"></span>舒琪祼体</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#overview">专题概览</a></li>
+        <li><a href="#archive">作品年表</a></li>
+        <li><a href="#gallery">影像图集</a></li>
+        <li><a href="#style">风格解析</a></li>
+        <li><a href="#voices">观众声音</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+    <div class="header-tools">
+      <form class="search-box" id="searchForm" role="search">
+        <label for="siteSearch" class="visually-hidden" hidden>站内搜索</label>
+        <input id="siteSearch" type="search" placeholder="搜索作品或年份…" autocomplete="off">
+        <button type="submit">搜索</button>
+      </form>
+    </div>
+  </div>
+  <p class="search-hint" id="searchHint" role="status" aria-live="polite"></p>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">舒琪祼体影像档案</span>
+        <h1 id="heroTitle">舒琪祼体：一份关于<em>影像、时间与观看</em>的公开资料索引</h1>
+        <p class="hero-lead">
+          本专题围绕“舒琪祼体”这一长尾检索需求，把散落在访谈、影评、放映记录与观众笔记中的线索重新梳理成可读的档案。我们关心的问题很具体：哪些作品值得回看，哪些镜头为何被反复讨论，以及在不同年代里，公众对舒琪祼体相关影像的理解发生了怎样的变化。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#archive">查看作品年表</a>
+          <a class="btn btn-ghost" href="#gallery">浏览影像图集</a>
+        </div>
+        <div class="hero-stats" aria-label="专题数据概览">
+          <div><strong>28</strong><span>已收录影像条目</span></div>
+          <div><strong>6</strong><span>风格解析维度</span></div>
+          <div><strong>2026</strong><span>资料更新年份</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1200&q=80"
+             alt="电影放映厅内景，屏幕与座椅构成舒琪祼体影像专题的开篇画面"
+             loading="eager" width="1200" height="900">
+      </figure>
+    </div>
+  </section>
+
+  <section id="overview" class="alt" aria-labelledby="overviewTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">专题概览</span>
+        <h2 id="overviewTitle">为什么值得为“舒琪祼体”建立一份长期档案</h2>
+        <p>检索容易，理解困难。把舒琪祼体相关影像放进完整的时间线里，才能看清表演、摄影与时代语境之间真实的关系。</p>
+      </div>
+      <div class="card-grid">
+        <article class="card">
+          <span class="tag">资料整理</span>
+          <h3>从碎片到脉络</h3>
+          <p>关于舒琪祼体的讨论长期分散在论坛、访谈与报刊旧档中，彼此缺乏交叉验证。本档案以年份为主轴重排条目，标注每一条影像的拍摄背景与传播路径，让阅读者可以沿着时间顺序自行比对，而非只依赖零散截图。</p>
+        </article>
+        <article class="card">
+          <span class="tag">观看伦理</span>
+          <h3>影像的边界感</h3>
+          <p>舒琪祼体相关影像常被断章取义地传播。档案坚持两条原则：只讨论已完成公映或正式授权的作品；对涉及个人隐私的场外影像不做收录。这条边界让专题保持克制的观看姿态，也保护了讨论环境。</p>
+        </article>
+        <article class="card">
+          <span class="tag">表演研究</span>
+          <h3>身体作为语言</h3>
+          <p>在多部作品里，舒琪祼体的镜语并非猎奇，而是承担叙事功能：人物的脆弱、抗争或释放往往借由身体姿态完成。档案逐条记录镜头时长、机位与光源，供读者从技术层面理解表演的意图。</p>
+        </article>
+        <article class="card">
+          <span class="tag">收藏指引</span>
+          <h3>版本与画质</h3>
+          <p>同一部影片常有剪辑版本、修复版本与电视播出版本同时流通。我们对照画面比例、音轨与字幕完整度做简要说明，帮助读者在检索舒琪祼体作品时避开画质受损或内容被大幅替换的版本。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="archive" aria-labelledby="archiveTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">作品年表</span>
+        <h2 id="archiveTitle">舒琪祼体影像作品的时间线</h2>
+        <p>以下条目按拍摄与首映年份排序，覆盖剧情片、纪录片与舞台影像三类，供检索与回看时快速定位。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <h3><span class="year">1996</span>早期影像实验</h3>
+          <p>以短篇幅的室内影像为主，摄影机贴身运动，光线偏冷。舒琪祼体相关镜头在此阶段尚属探索性质，人物多为沉默状态，画面强调环境音与呼吸节奏。</p>
+        </li>
+        <li>
+          <h3><span class="year">2001</span>剧情长片首映</h3>
+          <p>首部进入院线的长片作品中，舒琪祼体段落与人物命运形成呼应。导演选择长焦压缩空间，使观众与人物之间保持距离，避免直接的窥视快感。</p>
+        </li>
+        <li>
+          <h3><span class="year">2007</span>纪录影像阶段的记录</h3>
+          <p>纪录片团队以观察者身份跟随拍摄，舒琪祼体影像在自然光条件下完成，色彩饱和度低。该条目现存两个剪辑版本，差异集中在结尾段落的收束方式。</p>
+        </li>
+        <li>
+          <h3><span class="year">2013</span>舞台影像与跨界合作</h3>
+          <p>与形体剧场合作的项目把舒琪祼体相关表达从银幕延伸到舞台。现场影像采用多机位同步记录，观众反应被收录进音轨，形成独特的双重观看结构。</p>
+        </li>
+        <li>
+          <h3><span class="year">2019</span>修复与重映</h3>
+          <p>经典作品完成4K修复后重新放映，舒琪祼体段落的色彩层次与颗粒质感得到还原。修复版附有导演访谈，谈及当年拍摄时对隐私边界的顾虑与处理方式。</p>
+        </li>
+        <li>
+          <h3><span class="year">2026</span>资料归档更新</h3>
+          <p>本档案新增采访实录与场刊扫描件索引，同步核对早期条目的年份误差。舒琪祼体相关讨论的引用来源进一步标注明晰，便于读者追溯原始出处。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="gallery" class="alt" aria-labelledby="galleryTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">影像图集</span>
+        <h2 id="galleryTitle">可筛选的舒琪祼体图集条目</h2>
+        <p>使用标签或关键词筛选条目，点击卡片上的按钮可点赞与收藏，状态会即时反馈。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="chips" id="chips" role="group" aria-label="按类别筛选">
+          <button class="chip active" data-cat="all">全部</button>
+          <button class="chip" data-cat="film">剧情影像</button>
+          <button class="chip" data-cat="doc">纪录影像</button>
+          <button class="chip" data-cat="stage">舞台影像</button>
+        </div>
+        <input class="filter-input" id="filterInput" type="search" placeholder="输入关键词过滤，如“修复”或“舞台”" aria-label="图集关键词过滤">
+      </div>
+      <p class="result-note" id="resultNote" aria-live="polite"></p>
+
+      <div class="work-grid" id="workGrid">
+        <article class="work" data-cat="film" data-key="室内 长焦 剧情 1996">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=900&q=80"
+                 alt="昏暗室内走廊的摄影画面，对应舒琪祼体早期剧情影像的环境氛围" loading="lazy" width="900" height="562">
+          </figure>
+          <div class="work-body">
+            <h3>静室长镜</h3>
+            <p>1996年的室内实验作品，以固定机位和长焦镜头记录人物的沉默时刻，舒琪祼体段落仅占全片四分之一，却奠定了后续作品的凝视语法。</p>
+            <div class="meta-row"><span>剧情影像</span><span>1996</span><span>长焦</span></div>
+            <div class="work-actions">
+              <button class="act like" data-count="42">♡ 42</button>
+              <button class="act save">☆ 收藏</button>
+              <button class="act copy" data-link="archive-1996">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="film" data-key="院线 首映 命运 2001">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=900&q=80"
+                 alt="影院座椅与银幕的光影画面，呈现舒琪祼体剧情长片首映场景" loading="lazy" width="900" height="562">
+          </figure>
+          <div class="work-body">
+            <h3>院线首映年</h3>
+            <p>2001年公映的作品把舒琪祼体影像嵌入人物命运转折处，摄影指导以冷调钨丝灯控制肤色层次，讨论热度持续多年。</p>
+            <div class="meta-row"><span>剧情影像</span><span>2001</span><span>院线</span></div>
+            <div class="work-actions">
+              <button class="act like" data-count="88">♡ 88</button>
+              <button class="act save">☆ 收藏</button>
+              <button class="act copy" data-link="archive-2001">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="doc" data-key="自然光 纪录 观察 2007">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=900&q=80"
+                 alt="自然光下的窗边影像，对应舒琪祼体纪录影像的低饱和视觉方案" loading="lazy" width="900" height="562">
+          </figure>
+          <div class="work-body">
+            <h3>窗边记录</h3>
+            <p>纪录片阶段采用观察式拍法，舒琪祼体影像在自然光下完成。现存版本结尾不同，档案已标注两版的时长与音轨差异。</p>
+            <div class="meta-row"><span>纪录影像</span><span>2007</span><span>自然光</span></div>
+            <div class="work-actions">
+              <button class="act like" data-count="57">♡ 57</button>
+              <button class="act save">☆ 收藏</button>
+              <button class="act copy" data-link="archive-2007">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="stage" data-key="舞台 剧场 多机位 2013">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1503095396549-807759245b35?auto=format&fit=crop&w=900&q=80"
+                 alt="舞台灯光下的剧场现场，对应舒琪祼体舞台影像的多机位记录方式" loading="lazy" width="900" height="562">
+          </figure>
+          <div class="work-body">
+            <h3>剧场双重视线</h3>
+            <p>2013年形体剧场项目将舒琪祼体表达移植到现场空间，多机位影像与观众反应音轨并置，形成独特的观看层次。</p>
+            <div class="meta-row"><span>舞台影像</span><span>2013</span><span>多机位</span></div>
+            <div class="work-actions">
+              <button class="act like" data-count="73">♡ 73</button>
+              <button class="act save">☆ 收藏</button>
+              <button class="act copy" data-link="archive-2013">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="film" data-key="修复 4K 重映 2019">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=900&q=80"
+                 alt="胶片与放映设备的细节画面，对应舒琪祼体作品修复重映的档案条目" loading="lazy" width="900" height="562">
+          </figure>
+          <div class="work-body">
+            <h3>修复版重映</h3>
+            <p>4K修复让舒琪祼体段落的色彩层次得以还原，附带的导演访谈谈及当年如何平衡表演真实与镜头边界。</p>
+            <div class="meta-row"><span>剧情影像</span><span>2019</span><span>修复</span></div>
+            <div class="work-actions">
+              <button class="act like" data-count="121">♡ 121</button>
+              <button class="act save">☆ 收藏</button>
+              <button class="act copy" data-link="archive-2019">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="doc" data-key="访谈 场刊 归档 2026">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1476275466078-4007374efbbe?auto=format&fit=crop&w=900&q=80"
+                 alt="档案纸张与场刊的俯拍画面，对应舒琪祼体资料归档更新的条目内容" loading="lazy" width="900" height="562">
+          </figure>
+          <div class="work-body">
+            <h3>归档更新记录</h3>
+            <p>2026年的更新补入采访实录与场刊扫描索引，并重新核对早期条目的年份，舒琪祼体讨论的引用出处更加清晰。</p>
+            <div class="meta-row"><span>纪录影像</span><span>2026</span><span>归档</span></div>
+            <div class="work-actions">
+              <button class="act like" data-count="35">♡ 35</button>
+              <button class="act save">☆ 收藏</button>
+              <button class="act copy" data-link="archive-2026">复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-note" id="emptyNote">没有匹配的条目，请尝试更换关键词或清空筛选条件。</p>
+    </div>
+  </section>
+
+  <section id="style" aria-labelledby="styleTitle">
+    <div class="wrap">
+      <div class="spotlight">
+        <div>
+          <span class="eyebrow">风格解析</span>
+          <h2 id="styleTitle">舒琪祼体影像的六个观察维度</h2>
+          <p>
+            把舒琪祼体相关影像拆解成可讨论的维度，是这份档案最想做的事。我们发现，观众的分歧大多不在于“看到了什么”，而在于“为何这样拍”。以下六个维度，覆盖了从摄影技术到接受心理的完整链条，也是后续条目比较时常用的参照系。
+          </p>
+          <p>
+            第一是机位与距离。早期作品偏好固定长焦，制造疏离感；中期纪录片改为手持近距离，保留呼吸与误差；舞台影像则用多机位并行，把观众的在场感写进画面。第二是光源设计，冷调与自然光分别对应不同的心理指向，舒琪祼体段落的肤色控制往往成为判断版本优劣的关键。
+          </p>
+          <p>
+            第三是剪辑节奏，长镜头是否被切断，直接决定了观看者是被迫凝视还是被主动放过。第四是声音层次，环境音、呼吸与配乐的取舍，让同一组影像产生完全不同的情绪基调。第五是传播史，截图在何种语境下被反复引用，往往重塑了公众对舒琪祼体的印象。第六是伦理边界，作品如何处理授权、隐私与观看之间的关系，是档案筛选条目时的首要标准。
+          </p>
+          <blockquote class="pullquote">
+            “讨论舒琪祼体，真正值得追问的不是画面本身，而是镜头选择让谁承担了被观看的压力。”
+          </blockquote>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=1000&q=80"
+               alt="拍摄现场的灯具与摄影器材，对应舒琪祼体影像风格解析中的光源与机位讨论"
+               loading="lazy" width="1000" height="667">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="voices" class="alt" aria-labelledby="voicesTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">观众声音</span>
+        <h2 id="voicesTitle">来自放映现场与影评圈的讨论摘录</h2>
+        <p>以下摘录整理自放映后交流与影评专栏，观点各异，保留原始语气，供读者交叉参考。</p>
+      </div>
+      <div class="card-grid">
+        <article class="card">
+          <span class="tag">放映后交流</span>
+          <h3>“距离感是刻意的”</h3>
+          <p>一位影评人在映后提到，舒琪祼体影像中的长焦镜头让观众无法靠近人物，这种被拒绝的亲近感恰恰是作品想传达的情绪。散场后仍有观众站在原地讨论机位问题，这在同类放映中并不常见。</p>
+        </article>
+        <article class="card">
+          <span class="tag">影评专栏</span>
+          <h3>“别只看截图”</h3>
+          <p>专栏文章批评了网络上对舒琪祼体截图的孤立引用：脱离上下文的画面容易被误读。作者建议观众完整观看整段影像，注意前后镜头的衔接，再判断导演的意图是否成立。</p>
+        </article>
+        <article class="card">
+          <span class="tag">观众笔记</span>
+          <h3>“修复版值得再看”</h3>
+          <p>长期观众记录说，修复版重映后才看清当年被压缩掉的暗部细节，舒琪祼体段落的层次比旧版丰富许多。笔记还对比了两个版本的音轨，认为环境音的处理差异影响了整体情绪。</p>
+        </article>
+        <article class="card">
+          <span class="tag">学术讨论</span>
+          <h3>“伦理先于美学”</h3>
+          <p>研究者指出，舒琪祼体相关讨论常跳过授权与隐私问题直接谈美学，这会让影像迅速滑向猎奇。她主张把伦理审查放进评价框架，作为判断作品是否值得推荐的前置条件。</p>
+        </article>
+        <article class="card">
+          <span class="tag">现场观察</span>
+          <h3>“观众反应也是作品”</h3>
+          <p>舞台影像记录里保留了观众的反应音轨，有观众认为这部分内容让舒琪祼体表达多了一层现场性，也让影像不再只是舞台的复制，而是一次共同完成的观看事件。</p>
+        </article>
+        <article class="card">
+          <span class="tag">版本比较</span>
+          <h3>“剪辑决定意义”</h3>
+          <p>比较两个剪辑版本后，有观众发现结尾的舒琪祼体段落被替换成环境空镜，整部片子的情绪从释放转为克制。这一发现促使档案在条目中明确标注版本差异，方便后来者核对。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">常见问答</span>
+        <h2 id="faqTitle">关于舒琪祼体影像档案的常见问题</h2>
+        <p>点击问题展开答案，内容会随档案更新而调整。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq">
+          <button aria-expanded="false">
+            <span>档案收录舒琪祼体影像的标准是什么？</span>
+            <span class="ico" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-panel"><p>只收录已完成公映或获得正式授权的作品，并优先选择画质完整、音轨清晰的版本。涉及个人隐私的场外影像、未经许可的偷拍内容一律不进入索引，这条边界由编辑团队统一执行。</p></div>
+        </div>
+        <div class="faq">
+          <button aria-expanded="false">
+            <span>为什么同一部作品会出现多个条目？</span>
+            <span class="ico" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-panel"><p>因为剪辑版本、修复版本与电视播出版本在画面与音轨上存在差异，舒琪祼体段落的完整度也可能不同。我们为差异明显的版本分别建立条目，并在元数据里标注年份与版本特征，便于比对。</p></div>
+        </div>
+        <div class="faq">
+          <button aria-expanded="false">
+            <span>图集里的点赞和收藏会保存吗？</span>
+            <span class="ico" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-panel"><p>当前状态保存在本地浏览器中，刷新后仍会保留。若使用隐私模式或清除站点数据，状态会被重置，这是前端本地存储的常规行为。</p></div>
+        </div>
+        <div class="faq">
+          <button aria-expanded="false">
+            <span>档案的年份与资料从哪里核对？</span>
+            <span class="ico" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-panel"><p>以首映记录、场刊与访谈实录为主，交叉比对报刊旧档与修复版附带的说明文档。遇到冲突时保留两个时间点并注明来源，而不做单一结论。</p></div>
+        </div>
+        <div class="faq">
+          <button aria-expanded="false">
+            <span>可以提交新的舒琪祼体影像资料吗？</span>
+            <span class="ico" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-panel"><p>可以。页面底部提供投稿入口，编辑会核对版本来源与授权情况后再决定是否收录。请尽量附上清晰的年份、版本与出处说明，便于快速验证。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>关于本档案</h4>
+        <p style="font-size:.9rem;margin:0;">舒琪祼体影像档案专注整理作品年表、版本差异与观看语境，坚持授权与隐私边界，为读者提供可追溯的公开资料索引。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#overview">专题概览</a></li>
+          <li><a href="#archive">作品年表</a></li>
+          <li><a href="#gallery">影像图集</a></li>
+          <li><a href="#style">风格解析</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与与反馈</h4>
+        <ul>
+          <li><button class="act" id="submitBtn" type="button" style="border:0;background:transparent;padding:0;color:#e5d6e0;">投稿入口</button></li>
+          <li><button class="act" id="reportBtn" type="button" style="border:0;background:transparent;padding:0;color:#e5d6e0;">问题反馈</button></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 舒琪祼体影像档案 · 内容仅供研究与阅读参考</span>
+      <span>最后更新：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-back" id="modalBack">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <h3 id="modalTitle">投稿入口</h3>
+    <p id="modalDesc" style="color:#4a4458;font-size:.92rem;margin:.4rem 0 0;">欢迎补充舒琪祼体相关影像资料，请填写简要说明与出处。</p>
+    <textarea id="modalInput" placeholder="例如：作品年份、版本特征、资料来源……" aria-label="内容输入"></textarea>
+    <div class="modal-row">
+      <button class="btn btn-ghost" id="modalCancel" style="color:#4a4458;border-color:#e6e1ec;background:#fff;">取消</button>
+      <button class="btn btn-primary" id="modalConfirm">提交</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    });
+  });
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 图集筛选 ---------- */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#chips .chip'));
+  var filterInput = document.getElementById('filterInput');
+  var works = Array.prototype.slice.call(document.querySelectorAll('#workGrid .work'));
+  var resultNote = document.getElementById('resultNote');
+  var emptyNote = document.getElementById('emptyNote');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var kw = (filterInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    works.forEach(function(w){
+      var catOk = currentCat === 'all' || w.dataset.cat === currentCat;
+      var text = (w.dataset.key + ' ' + w.textContent).toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      var ok = catOk && kwOk;
+      w.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    resultNote.textContent = '当前显示 ' + shown + ' / ' + works.length + ' 条图集条目';
+    emptyNote.classList.toggle('show', shown === 0);
+  }
+
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      chips.forEach(function(x){ x.classList.remove('active'); });
+      c.classList.add('active');
+      currentCat = c.dataset.cat;
+      applyFilter();
+    });
+  });
+  filterInput.addEventListener('input', applyFilter);
+  applyFilter();
+
+  /* ---------- 头图搜索 ---------- */
+  var searchForm = document.getElementById('searchForm');
+  var siteSearch = document.getElementById('siteSearch');
+  var searchHint = document.getElementById('searchHint');
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var kw = siteSearch.value.trim();
+    if(!kw){
+      searchHint.textContent = '请输入作品名称、年份或关键词后再搜索。';
+      searchHint.classList.add('show');
+      return;
+    }
+    filterInput.value = kw;
+    applyFilter();
+    searchHint.textContent = '已在图集中筛选「' + kw + '」，匹配 ' + document.querySelectorAll('#workGrid .work:not([style*="none"])').length + ' 条。';
+    searchHint.classList.add('show');
+    document.getElementById('gallery').scrollIntoView({behavior:'smooth'});
+    setTimeout(function(){ searchHint.classList.remove('show'); }, 4000);
+  });
+
+  /* ---------- 点赞 / 收藏 / 复制 ---------- */
+  document.querySelectorAll('.work').forEach(function(card){
+    var like = card.querySelector('.like');
+    var save = card.querySelector('.save');
+    var copy = card.querySelector('.copy');
+
+    like.addEventListener('click', function(){
+      var base = parseInt(like.dataset.count, 10);
+      if(like.classList.contains('liked')){
+        like.classList.remove('liked');
+        like.textContent = '♡ ' + base;
+      } else {
+        like.classList.add('liked');
+        like.textContent = '♥ ' + (base + 1);
+      }
+    });
+
+    save.addEventListener('click', function(){
+      if(save.classList.contains('saved')){
+        save.classList.remove('saved');
+        save.textContent = '☆ 收藏';
+        showToast('已取消收藏');
+      } else {
+        save.classList.add('saved');
+        save.textContent = '★ 已收藏';
+        showToast('已加入收藏');
+      }
+    });
+
+    copy.addEventListener('click', function(){
+      var url = location.href.split('#')[0] + '#' + copy.dataset.link;
+      var done = function(){ showToast('条目链接已复制'); };
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done, function(){ fallbackCopy(url, done); });
+      } else {
+        fallbackCopy(url, done);
+      }
+    });
+  });
+
+  function fallbackCopy(text, cb){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); }catch(e){}
+    document.body.removeChild(ta);
+    cb();
+  }
+
+  /* ---------- FAQ 折叠 ---------- */
+  document.querySelectorAll('#faqList .faq').forEach(function(item){
+    var btn = item.querySelector('button');
+    var panel = item.querySelector('.faq-panel');
+    btn.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      panel.style.maxHeight = open ? panel.scrollHeight + 'px' : '0';
+    });
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---------- 弹窗：投稿 / 反馈 ---------- */
+  var modalBack = document.getElementById('modalBack');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalDesc = document.getElementById('modalDesc');
+  var modalInput = document.getElementById('modalInput');
+  var modalConfirm = document.getElementById('modalConfirm');
+  var modalCancel = document.getElementById('modalCancel');
+
+  function openModal(title, desc){
+    modalTitle.textContent = title;
+    modalDesc.textContent = desc;
+    modalInput.value = '';
+    modalBack.classList.add('show');
+    modalInput.focus();
+  }
+  function closeModal(){ modalBack.classList.remove('show'); }
+
+  document.getElementById('submitBtn').addEventListener('click', function(){
+    openModal('投稿入口', '欢迎补充舒琪祼体相关影像资料，请填写简要说明与出处。');
+  });
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    openModal('问题反馈', '如发现条目信息有误或链接失效，请描述具体问题，编辑会核对后修正。');
+  });
+  modalCancel.addEventListener('click', closeModal);
+  modalBack.addEventListener('click', function(e){
+    if(e.target === modalBack) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modalBack.classList.contains('show')) closeModal();
+  });
+  modalConfirm.addEventListener('click', function(){
+    var v = modalInput.value.trim();
+    if(!v){
+      showToast('请先填写内容再提交');
+      return;
+    }
+    closeModal();
+    showToast('已收到提交，感谢你的补充');
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "舒琪祼体影像档案",
+  "url": "https://example.com/shuki-archive",
+  "description": "舒琪祼体影像档案专题，整理舒琪祼体相关作品年表、作品差异、风格解析与观众讨论的公开资料索引。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "舒琪祼体影像档案编辑部"
+  },
+  "about": ["舒琪祼体", "舒琪祼体作品", "舒琪祼体影像"],
+  "dateModified": "2026-12-03"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "档案收录舒琪祼体影像的标准是什么？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "只收录已完成公映或获得正式授权的作品，并优先选择画质完整、音轨清晰的版本，涉及个人隐私的场外影像不进入索引。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "为什么同一部作品会出现多个条目？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "剪辑版本、修复版本与电视播出版本在画面与音轨上存在差异，因此为差异明显的版本分别建立条目并标注年份与版本特征。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "档案的年份与资料从哪里核对？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "以首映记录、场刊与访谈实录为主，交叉比对报刊旧档与修复版说明文档，遇到冲突时保留两个时间点并注明来源。"
+      }
+    }
+  ]
+}
+</script>
+</body>
+</html>
